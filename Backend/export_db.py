@@ -2,6 +2,8 @@ import sqlite3
 import re
 import sys
 
+import utils.transport
+import utils.session
 def convert_sqlite_to_mysql(sqlite_file, mysql_file):
     conn = sqlite3.connect(sqlite_file)
     cursor = conn.cursor()
